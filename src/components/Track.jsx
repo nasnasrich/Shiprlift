@@ -103,13 +103,13 @@ const shipmentsData = {
     ],
   },
 
-  TRK987654LY: {
+  SRP9876540560: {
       // status: "On Hold",
     status: "In Transit",
      receipt: "payment.png",
     mapStatus: "In Transit",
     dispatchCountry: "Libya",
-    destinationCountry: "Brazil",
+    destinationCountry: "Ecuador",
 
     packageInfo: {
       description: "Priority Cargo",
@@ -122,16 +122,16 @@ const shipmentsData = {
       Sealnumber: "SEAL55661",
       dimensions: "120 × 80 × 70 cm",
       origin: "Benghazi, Libya",
-      destination: "Brazil",
+      destination: "Ecuador",
     },
 
     receiver: {
-      name: "Zaida Figueredo Fuentes",
-      email: "zaida691121@gmail.com",
-      phone: "+5547988558302",
-      country: "Brazil",
-      postal: "89207530",
-      address: "Rua Sind Costa dos Santos, Barrio Gunabara, #298",
+      name: "Lisandro Leopoldo Farias Intriago",
+      email: "fariasintriagolisandroleopoldo@gmail.com",
+      phone: "+5930959691393",
+      country: "Ecuador",
+      postal: "120604",
+      address: "Address: Las Tecas Hacienda Solita venue",
     },
 
     
@@ -146,15 +146,16 @@ const shipmentsData = {
     route: [
       // { country: "Libya", city: "Benghazi", coords: [32.1167, 20.0667] },
       // {country: "Turkey", city: "Istanbul",coords: [41.0082, 28.9784],},
-       {country: "International Air Route",city: "Eastern Mediterranean",coords: [34.5, 34.0],},
-         {country: "Egypt",city: "Cairo",coords: [30.0444, 31.2357],},
+      //  {country: "International Air Route",city: "Eastern Mediterranean",coords: [34.5, 34.0],},
+      {country: "Libya", city: "Benghazi", coords: [32.07, 20.09],}
+        //  {country: "Egypt",city: "Cairo",coords: [30.0444, 31.2357],},
 
     ],
     
 
     history: [
       {
-        date: "2026-08-15",
+        date: "2026-12-05",
         time: "10:20PM",
         location: "Benghazi, Libya",
         status: "Shipment Created",
@@ -177,35 +178,35 @@ const shipmentsData = {
       //   remarks: "Shipment Departed",
       // },
 
-       {
-    date: "2026-08-16",
-    time: "11:00AM",
-    location: "Istanbul, Turkey",
-    status: "In Transit",
-    updatedBy: "WH-210",
-    remarks: "Shipment in transit through international air cargo hub",
-  },
+  //      {
+  //   date: "2026-08-16",
+  //   time: "11:00AM",
+  //   location: "Istanbul, Turkey",
+  //   status: "In Transit",
+  //   updatedBy: "WH-210",
+  //   remarks: "Shipment in transit through international air cargo hub",
+  // },
 
-   {
-    date: "2026-08-17",
-    time: "02:00PM",
-    location: "Eastern Mediterranean Air Route",
-    // status: "In Transit",
-    status: "Cargo En Route",
-    updatedBy: "WH-210",
-    remarks: "Shipment continuing through international air cargo network",
-  },
+  //  {
+  //   date: "2026-08-17",
+  //   time: "02:00PM",
+  //   location: "Eastern Mediterranean Air Route",
+  //   // status: "In Transit",
+  //   status: "Cargo En Route",
+  //   updatedBy: "WH-210",
+  //   remarks: "Shipment continuing through international air cargo network",
+  // },
 
-  {
-    date: "2026-08-18",
-    time: "10:50AM",
-    location: "Cairo International Airport, Egypt",
-    // status: "On Hold",
-    // status: "In Transit",
-    status: "Shipment En Route",
-    updatedBy: "WH-210",
-    remarks: "Shipment temporarily placed on hold pending further processing",
-    },
+  // {
+  //   date: "2026-08-18",
+  //   time: "10:50AM",
+  //   location: "Cairo International Airport, Egypt",
+  //   // status: "On Hold",
+  //   // status: "In Transit",
+  //   status: "Shipment En Route",
+  //   updatedBy: "WH-210",
+  //   remarks: "Shipment temporarily placed on hold pending further processing",
+  //   },
 
     ],
   },
