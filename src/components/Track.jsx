@@ -163,6 +163,16 @@ const shipmentsData = {
         updatedBy: "WH-210",
         remarks: "Shipment dispatched via express air freight",
       },
+
+       {
+        date: "2026-12-06",
+        time: "12:10PM",
+        location: "Monastir, Tunisia",
+        status: "Arrived at International Transit Hub",
+        // status:"In Transit",
+        updatedBy: "WH-210",
+        remarks: "Shipment received and scanned, awaiting onward international connection",
+      },
       // {
       //   date: "2026-05-12",
       //   time: "08:30AM",
