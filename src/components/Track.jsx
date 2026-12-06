@@ -147,9 +147,9 @@ const shipmentsData = {
       // { country: "Libya", city: "Benghazi", coords: [32.1167, 20.0667] },
       // {country: "Turkey", city: "Istanbul",coords: [41.0082, 28.9784],},
       //  {country: "International Air Route",city: "Eastern Mediterranean",coords: [34.5, 34.0],},
-      {country: "Libya", city: "Benghazi", coords: [32.07, 20.09],}
+      // {country: "Libya", city: "Benghazi", coords: [32.07, 20.09],}
+      {country: "Spain", city: "Madrid",coords: [40.4983, -3.5676],}
         //  {country: "Egypt",city: "Cairo",coords: [30.0444, 31.2357],},
-
     ],
     
 
@@ -173,20 +173,15 @@ const shipmentsData = {
         updatedBy: "WH-210",
         remarks: "Shipment received and scanned, awaiting onward international connection",
       },
-      // {
-      //   date: "2026-05-12",
-      //   time: "08:30AM",
-      //   // location: "Abu Dhabi",
-      //   // location: "Frankfurt, Germany",
-      //   location: "London",
-      //   status:"In Transit",
-      //   // status: "On Hold",
-      //   // status: "Held by Customs",
-      //   // status: "Shipment En Route",
-      //   // status: "Cargo En Route",
-      //   updatedBy: "WH-210",
-      //   remarks: "Shipment Departed",
-      // },
+     
+      {
+        date: "2026-12-06",
+        time: "08:08PM",
+        location: "Madrid, Spain",
+        status: "Arrived at European Transit Hub",
+        updatedBy: "WH-210",
+        remarks: "Shipment processed and awaiting onward connection",
+      },
 
   //      {
   //   date: "2026-08-16",
