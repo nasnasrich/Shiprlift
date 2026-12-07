@@ -135,12 +135,7 @@ const shipmentsData = {
     },
 
     
-    // payment: {
-    // receiptNo: "SRL-20260711-002",
-    // amount: "$1,750",
-    // paidDate: "2026-07-12",
-    // method: "Visa Card"
-    //  },
+    
 
 
     route: [
@@ -148,9 +143,9 @@ const shipmentsData = {
       // {country: "Turkey", city: "Istanbul",coords: [41.0082, 28.9784],},
       //  {country: "International Air Route",city: "Eastern Mediterranean",coords: [34.5, 34.0],},
       // {country: "Libya", city: "Benghazi", coords: [32.07, 20.09],}
-      {country: "Spain", city: "Madrid",coords: [40.4983, -3.5676],}
-        //  {country: "Egypt",city: "Cairo",coords: [30.0444, 31.2357],},
-    ],
+      // {country: "Spain", city: "Madrid",coords: [40.4983, -3.5676],}
+        {country: "Colombia", city: "Bogotá", coords: [4.7110, -74.0721],},
+      ],
     
 
     history: [
@@ -183,35 +178,16 @@ const shipmentsData = {
         remarks: "Shipment processed and awaiting onward connection",
       },
 
-  //      {
-  //   date: "2026-08-16",
-  //   time: "11:00AM",
-  //   location: "Istanbul, Turkey",
-  //   status: "In Transit",
-  //   updatedBy: "WH-210",
-  //   remarks: "Shipment in transit through international air cargo hub",
-  // },
 
-  //  {
-  //   date: "2026-08-17",
-  //   time: "02:00PM",
-  //   location: "Eastern Mediterranean Air Route",
-  //   // status: "In Transit",
-  //   status: "Cargo En Route",
-  //   updatedBy: "WH-210",
-  //   remarks: "Shipment continuing through international air cargo network",
-  // },
+        {
+        date: "2026-12-07",
+        time: "04:10AM",
+        location: "Bogota, Colombia",
+        status: "Arrived at South American Transit Hub",
+        updatedBy: "WH-210",
+        remarks: "Shipment received and processed for onward delivery",
+      },
 
-  // {
-  //   date: "2026-08-18",
-  //   time: "10:50AM",
-  //   location: "Cairo International Airport, Egypt",
-  //   // status: "On Hold",
-  //   // status: "In Transit",
-  //   status: "Shipment En Route",
-  //   updatedBy: "WH-210",
-  //   remarks: "Shipment temporarily placed on hold pending further processing",
-  //   },
 
     ],
   },
