@@ -104,8 +104,8 @@ const shipmentsData = {
   },
 
   SRP9876540560: {
-      // status: "On Hold",
-    status: "In Transit",
+      status: "On Hold",
+    // status: "In Transit",
      receipt: "payment.png",
     mapStatus: "In Transit",
     dispatchCountry: "Libya",
@@ -144,7 +144,9 @@ const shipmentsData = {
       //  {country: "International Air Route",city: "Eastern Mediterranean",coords: [34.5, 34.0],},
       // {country: "Libya", city: "Benghazi", coords: [32.07, 20.09],}
       // {country: "Spain", city: "Madrid",coords: [40.4983, -3.5676],}
-        {country: "Colombia", city: "Bogotá", coords: [4.7110, -74.0721],},
+        // {country: "Colombia", city: "Bogotá", coords: [4.7110, -74.0721],},
+        {country: "Colombia", city: "Medellín", coords: [6.2442, -75.5812],},
+
       ],
     
 
@@ -186,6 +188,16 @@ const shipmentsData = {
         status: "Arrived at South American Transit Hub",
         updatedBy: "WH-210",
         remarks: "Shipment received and processed for onward delivery",
+      },
+
+
+          {
+        date: "2026-12-07",
+        time: "05:48AM",
+        location: "Medellín, Colombia",
+        status: "Held for Customs Clearance",
+        updatedBy: "WH-210",
+        remarks: "Shipment temporarily held for customs inspection.",
       },
 
 
